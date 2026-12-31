@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Charles Marchand portfolio</title>
+<meta name="description" content="Charles Marchand, Technical Game Designer">
+<meta property="og:title" content="Charles Marchand, Technical Game Designer"><meta property="og:type" content="website"><meta property="og:url" content="https://charles7598.github.io/CharlesMarchand_Portfolio.github.io/"><meta property="og:image" content="https://charles7598.github.io/CharlesMarchand_Portfolio.github.io/img/trailer.jpg">
+<meta name="viewport" content="width=device-width,initial-scale=1"><style>
+@font-face {
+  font-family: 'Pixelify Sans';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(fonts/PixelifySans-latin-ext.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Pixelify Sans';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(fonts/PixelifySans-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Sofia Sans';
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url(fonts/SofiaSans-latin-ext.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Sofia Sans';
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url(fonts/SofiaSans-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Sofia Sans Extra Condensed';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url(fonts/SofiaSansExtraCondensed-latin-ext.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Sofia Sans Extra Condensed';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url(fonts/SofiaSansExtraCondensed-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:56px}
+body{margin:0;color-scheme:light;background:#d9202f;color:#1a0b0d;font:500 17px/1.55 "Sofia Sans",system-ui,sans-serif;overflow-x:clip}
+section,.hero,footer{background:var(--bg);color:var(--ink)}
+.hero,footer{--bg:#d9202f;--ink:#160507;--hot:#160507}
+.paper{--bg:#fff;--ink:#1a0b0d;--hot:#c4142a}
+.bb{--bg:#25060b;--ink:#f8e9e6;--hot:#ff6b66}
+.sl{--bg:#7fd858;--ink:#0d2110;--hot:#0d2110}
+.tl{--bg:#0c0a09;--ink:#ece4da;--hot:#e3c08f}
+.ev{--bg:#cbbabd;--ink:#1e1518;--hot:#00594f}
+.pg{padding:clamp(36px,5vw,72px) max(5vw,18px);position:relative}.in{max-width:1200px;margin:auto}
+h1,h2,h3{font-family:"Sofia Sans Extra Condensed",Impact,sans-serif;font-weight:800;text-transform:uppercase;line-height:.95;margin:0 0 .4em;text-wrap:balance}
+h1{font-size:clamp(64px,13.4vw,190px);line-height:.8;margin:0}h2{font-size:clamp(52px,7vw,92px)}h3{font-size:clamp(34px,4vw,52px)}
+h4{font-size:19px;margin:1.1em 0 .3em;color:var(--hot)}
+.sl h2,.sl h3{font-family:"Pixelify Sans",monospace;font-weight:600;text-transform:none;line-height:1}.sl h3{font-size:clamp(28px,3.3vw,42px)}.sl h2{font-size:clamp(56px,8vw,104px)}
+p{margin:0 0 1em;max-width:68ch}.big{font-size:clamp(19px,1.9vw,24px);line-height:1.42}b{color:var(--hot);font-weight:700}
+ul{margin:0;padding:0;list-style:none}li{margin:0 0 .75em;padding-left:1.1em;position:relative}li:before{content:"";position:absolute;left:0;top:.55em;width:.45em;height:.45em;background:var(--hot)}
+figure{margin:0}img{display:block;max-width:100%}figure img{width:100%;object-fit:cover}figcaption{font-size:15px;margin-top:8px}figure a{display:block}figure+p{margin-top:18px}
+a{color:inherit}a:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(24px,4vw,56px);align-items:center}.w{grid-template-columns:minmax(0,1.35fr) minmax(0,1fr)}.w.r{grid-template-columns:minmax(0,1fr) minmax(0,1.35fr)}
+.sl .w.r{grid-template-columns:minmax(0,1.35fr) minmax(0,1fr)}
+.eng{height:72px;width:auto;margin:0 0 24px}.sl .eng,.ev .eng{filter:brightness(0)}.sl .eng{height:46px}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;background:var(--ink);color:var(--bg);font-weight:700;text-decoration:none}.btn:hover{background:var(--hot)}footer .btn{color:#fff}footer .btn:hover{background:#fff;color:#160507}
+.links{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0 0;max-width:none}
+.hero .in{max-width:1500px}.hero header{display:flex;flex-direction:column;gap:14px}.hero header p{font-size:clamp(20px,2.4vw,34px);font-weight:700;margin:0 0 .8em}
+.worlds{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0}.worlds a{position:relative;overflow:hidden;height:clamp(280px,46vh,520px);clip-path:polygon(14% 0,100% 0,86% 100%,0 100%);margin-inline:-3.5%;background:#160507;color:#fff;text-decoration:none}
+.worlds img{width:100%;height:100%;object-fit:cover;transition:transform .35s}.worlds a:hover img,.worlds a:focus-visible img{transform:scale(1.06)}
+.worlds span{position:absolute;left:0;right:0;bottom:0;padding:60px 18% 14px 9%;background:linear-gradient(#0000,#000d);font:800 clamp(26px,3vw,42px)/.95 "Sofia Sans Extra Condensed",Impact,sans-serif;text-transform:uppercase}
+.logo{margin-bottom:20px}.logo img{width:min(400px,100%)}
+.sheet li{padding:7px 0;margin:0;border-bottom:1px solid #ffffff2e;font-size:18px}.sheet li:before{display:none}
+dl{margin:22px 0 0}dl div{display:grid;grid-template-columns:6.5em minmax(0,1fr);gap:12px;padding:8px 0;border-top:1px solid color-mix(in srgb,var(--ink) 30%,transparent)}dt{font-weight:700}dd{margin:0}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr)) minmax(0,1.5fr);gap:22px;align-items:start}.role{padding-left:18px}.role h3{font-size:34px}.role li{margin-bottom:.2em}
+.rules li{font-size:clamp(20px,2vw,25px);line-height:1.25;padding:13px 0;margin:0;border-bottom:1px solid #ffffff2e}.rules li:before{display:none}
+.feel{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,3.4fr) minmax(0,1fr);gap:28px;align-items:center}.feel li{padding:0;margin:0;font-weight:700;line-height:1.25;padding-block:14px;border-top:2px solid var(--hot)}.feel li:before{display:none}
+.jump{list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));padding:0;margin:18px 0 32px}.jump li{padding:22px 24px;margin:0;font-weight:600;font-size:18px;background:#0d2110;color:#d9ffc9}.jump li:nth-child(2){background:#1e5a2b}.jump li:nth-child(3){background:#fff;color:#0d2110}.jump li:before{display:none}.jump i{display:block;font:800 46px/1 "Sofia Sans Extra Condensed",Impact,sans-serif;margin-bottom:10px}
+.full{overflow:hidden}.full .in{position:static}.bg{position:absolute;inset:0;width:68%;height:100%;object-fit:cover;object-position:52% 60%;-webkit-mask:linear-gradient(90deg,#000 72%,#0000);mask:linear-gradient(90deg,#000 72%,#0000)}.over{position:relative;width:min(560px,100%);margin-left:auto;text-shadow:0 1px 10px #000}.over .eng{margin:24px 0 0}
+.gridp{align-items:start}.gridp p{margin:0}.gridp h4{margin-top:0;font-size:22px}
+.spells{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}.spells div{padding:28px 26px}.ice{background:#bfe6f2}.fire{background:#e2502a;color:#1c0702}.stone{background:#4a3c40;color:#f6ecee}
+.mail{font:800 clamp(27px,5.6vw,84px)/1 "Sofia Sans Extra Condensed",Impact,sans-serif;text-decoration:none;overflow-wrap:anywhere}
+.top{position:sticky;top:0;z-index:5;background:#160507;color:#fff}.top nav{display:flex;gap:4px;overflow-x:auto;padding:0 max(5vw,12px);scrollbar-width:none}.top a{flex:none;padding:12px 10px;min-height:44px;font-weight:600;font-size:15px;text-decoration:none}.top a:hover{color:#ff8a84}
+.life{height:5px;background:#4a1015}.life i{display:block;height:100%;background:#ff3b41;transform-origin:0 0}
+@supports(animation-timeline:scroll()){.life i{animation:drain linear both;animation-timeline:scroll()}}@keyframes drain{to{transform:scaleX(0)}}
+@media(max-width:820px){.two,.w,.w.r,.sl .w.r{grid-template-columns:minmax(0,1fr)}.three{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.role{grid-column:1/-1;padding:0;margin-top:16px}.feel{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}.feel figure{grid-column:1/-1;grid-row:1}.spells,.jump{grid-template-columns:minmax(0,1fr)}.full{padding-top:56vw}.bg{width:100%;height:70vw;object-position:0 50%;-webkit-mask:linear-gradient(#000 60%,#0000);mask:linear-gradient(#000 60%,#0000)}}
+@media(max-width:600px){.worlds{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.worlds a{clip-path:none;margin:0;height:200px}.worlds span{padding:40px 12px 10px}h1{font-size:25vw}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.worlds img{transition:none}}
+</style></head><body id="top">
+<div class="top"><nav aria-label="Sections"><a href="#who-am-i">Who am I?</a><a href="#references">References</a><a href="#bloodbound">Bloodbound</a><a href="#slimey">Slimey</a><a href="#the-light-above">The light above</a><a href="#evil-tide">Evil tide</a><a href="#contact">Contact</a></nav><div class="life" aria-hidden="true"><i></i></div></div>
+<main><div class="pg hero"><div class="in"><header><h1>Charles Marchand</h1><p>Technical Game Designer</p></header>
+<nav class="worlds" aria-label="Summary">
+<a href="#bloodbound"><img src="img/godric.jpg" alt="" style="object-position:50% 0"><span>BloodBound</span></a>
+<a href="#slimey"><img src="img/deaths.jpg" alt=""><span>Slimey</span></a>
+<a href="#the-light-above"><img src="img/watch.jpg" alt="" style="object-position:42% 60%"><span>The light Above</span></a>
+<a href="#evil-tide"><img src="img/spikes.jpg" alt="" style="object-position:34% 50%"><span>Evil Tide</span></a>
+</nav></div></div><section id="who-am-i" class="paper"><div class="pg "><div class="in"><div class="two w"><div><h2>Who am I?</h2>
+<p>My name is Charles Marchand. I have been immersed in gaming and pop culture since I was very young, and I am very happy and excited to have made it my career.</p>
+<p>I love prototyping combat systems and game systems, working on lore and narration, designing how to make everything come together in level design and, what I enjoy the most, working on the game feel: the art of making actions and the transitions between them satisfying. This is what keeps me playing a game for hundreds of hours, over and over.</p>
+<p>I'm always eager to learn new skills to achieve my goals. I love working with game engines and I'm not afraid of documentation.</p>
+<p>Originally in classic business studies, I shifted toward my passions after Covid. My first step was a full-stack development bootcamp at Le Wagon Paris.</p>
+</div><div><figure><img src="img/charles.jpg" alt="Portrait of Charles Marchand" style="aspect-ratio:1/1;object-position:50% 50%"></figure><p class="links"><a class="btn" href="https://drive.google.com/file/d/1fDZJzRa364iTk_2vaEc4GL1VZgE0vpOW/view?usp=sharing" target="_blank" rel="noopener">Link to my CV</a><a class="btn" href="Charles-Marchand-Portfolio.pdf" download>Download as PDF</a></p></div></div></div></div></section><section id="references" class="paper"><div class="pg covers"><div class="in"><h2>References</h2><div class="two"><div>
+<p>These are games I spent countless hours on, or that were a one-time blast.<br>When a game appears on the list, the whole series is included.<br>A lot more games could be listed here, of course.</p></div><div>
+<p>You can find me nerding out about amazing universes like LOTR, Warhammer 40K, Warcraft, etc.<br>I'm also very fond of other media such as movies, anime and manga.</p></div></div>
+<figure><img src="img/games.jpg" alt="Covers of favourite games, among them World of Warcraft, Path of Exile 2, Destiny 2, Diablo, Dark Souls, Apex Legends, Overwatch, Tekken, Starcraft, Hades and Outer Wilds" style="aspect-ratio:800/407;object-position:center"></figure></div></div></section><section id="bloodbound" class="bb"><div class="pg "><div class="in"><div class="two w"><div><h2 class="logo"><img src="img/bloodbound.png" alt="BloodBound"></h2>
+<figure><img src="img/castle.jpg" alt="A lone figure facing a red gothic castle" style="aspect-ratio:595/333;object-position:center"><figcaption>Illustration by Paul Baduel</figcaption></figure></div>
+<div><img class="eng" src="img/unreal.png" alt="Unreal Engine"><h3>Data Sheet</h3><ul class="sheet"><li>Team size : 10</li><li>6 months</li><li>Action / Adventure</li><li>3rd person</li><li>Controller</li><li>UE 5</li><li>PC/Windows</li><li>PEGI 18</li><li>15-25 min of gameplay</li></ul></div></div></div></div><div class="pg "><div class="in"><div class="two"><div class="big">
+<p>In a world where monsters are not just a legend, a father and son find themselves cursed after a <b>vampire attack</b>.</p>
+<p>In order to <b>save his son</b>, Godric will confront those who cursed him.</p>
+<p>This curse allows him to use <b>blood magic</b>. With his son’s life on the line, he will use it, even if it means <b>losing his humanity</b>.</p></div>
+<figure><img src="img/concept.jpg" alt="Concept art of Godric, back and front, with his swords" style="aspect-ratio:640/488;object-position:center"><figcaption>Concept art by Paul Baduel</figcaption></figure></div></div></div><div class="pg "><div class="in"><div class="two">
+<div><h3>Trailer</h3><figure><img src="img/trailer.jpg" alt="BloodBound trailer, a cathedral nave seen from above" style="aspect-ratio:16/9;object-position:center"></figure></div>
+<div><h3>Gameplay</h3><figure><a href="https://www.youtube.com/watch?v=aaGfV2Eqths" target="_blank" rel="noopener"><img src="img/bb-gameplay.jpg" alt="BloodBound gameplay video" style="aspect-ratio:16/9;object-position:center"></a><figcaption>Watch on YouTube</figcaption></figure></div></div></div></div><div class="pg "><div class="in"><h3>References</h3><div class="three">
+<figure><img src="img/sm2.jpg" alt="Space Marine 2 cover" style="aspect-ratio:4/5;object-position:50% 0"><figcaption>Space Marine 2</figcaption></figure><figure><img src="img/mordor.jpg" alt="Shadow of Mordor cover" style="aspect-ratio:4/5;object-position:50% 0"><figcaption>Shadow Of Mordor</figcaption></figure><figure><img src="img/gow.jpg" alt="God of War cover" style="aspect-ratio:4/5;object-position:50% 0"><figcaption>God Of War</figcaption></figure>
+<div class="role"><h3>My role in this project</h3><h4>Lead Game Design</h4><ul class=""><li>Gameplay</li><li>3C</li><li>Systems</li><li>Story / Universe</li><li>Keeping gameplay consistent</li></ul>
+<h4>Lead Programming</h4><ul class=""><li>Character 3C</li><li>Combat system</li><li>Game Feel</li><li>Animation BP</li><li>Assistance</li></ul></div></div></div></div><div class="pg "><div class="in"><h3>Combat system</h3><div class="two w"><div>
+<ul class="rules"><li>Revolves entirely around our <b>special health bar</b></li><li>Drawn sword = <b>health goes down every second</b></li><li>The life bar becomes a <b>timer</b></li><li>Attack = <b>Life Steal</b></li><li>Drain = Life Steal &amp; <b>Execute</b></li><li>Rage = stat boost + dash + costs life</li></ul></div><div>
+<ul class=""><li>Soft targeting system: <b>soft locking</b> on the desired target when attacking.</li><li>Ideal for simple and dynamic combat with a <b>medium number</b> of enemies per encounter (3-9)</li><li>Makes the most out of <b>2 enemy types</b>.</li></ul>
+<h4>Melee</h4><ul class=""><li>Usually numerous, placed <b>around</b> the player</li><li>Attack one after the other, with a jump attack to <b>change the rhythm</b></li><li><b>Anticipation</b> in the attack animations</li></ul>
+<h4>Range</h4><ul class=""><li>Projectiles to make the player <b>dodge more often</b></li><li>Reanimation to make the <b>fight last</b>, and so acts as a <b>priority target</b>.</li></ul></div></div></div></div><div class="pg "><div class="in"><h3>Ambitions</h3>
+<p class="big">We deliberately wanted to be ambitious on this project, to see how far we could go on creating a third-person action/adventure game. Optimising everything we could to make the most out of our time and experience.</p>
+<div class="two"><p>With no animators, I used Mixamo animations that I tweaked to slow down the anticipation and then add more weight to the swing.</p><p>I first made a hard-lock targeting system, which I then changed to a soft targeting system similar to Shadow of Mordor to better fit our combat system vision.</p><p>We delivered a combat system that was satisfying and worked well with low resources, as well as a cool twist as our KSP: the health bar management.</p><p>My favorite thing is working on the game feel. Below, two examples show the number of effects, tricks, etc. used to improve it. (More actions and more details will soon be documented)</p></div></div></div><div class="pg dk"><div class="in"><h3>Game feel</h3><div class="feel"><ul class=""><li>Controller Feedback</li><li>Dynamic enemy reaction</li><li>Directional camera shake</li><li>Impact Freeze Frame</li></ul><figure><img src="img/attack.jpg" alt="BloodBound combat, Attack" style="aspect-ratio:16/9;object-position:center"><figcaption>Attack</figcaption></figure><ul class=""><li>VFX Hit</li><li>Health Bar Shine</li><li>Targeting assist</li><li>Never-miss assist</li></ul></div></div></div><div class="pg dk"><div class="in"><h3>Game feel</h3><div class="feel"><ul class=""><li>Controller Feedback</li><li>Dynamic enemy animation</li><li>Camera shake ramp-up</li><li>Camera shake on impact</li></ul><figure><img src="img/drain.jpg" alt="BloodBound combat, Multiple Drain" style="aspect-ratio:16/9;object-position:center"><figcaption>Multiple Drain</figcaption></figure><ul class=""><li>Slow motion</li><li>VFX Drain</li><li>Death VFX</li><li>Drainable Icon</li></ul></div></div></div></section><section id="slimey" class="sl"><div class="pg "><div class="in"><div class="two"><figure><img src="img/slimey.jpg" alt="Slimey cover, a green pixel slime" style="aspect-ratio:1/1;object-position:center"></figure><div><img class="eng" src="img/unity.png" alt="Unity"><h2>Slimey</h2>
+<p class="big">Help Slimey escape from his prison lab! You can only jump, but your timing is everything! Will you be able to stay cool-headed?! Beware, you cannot stop!</p>
+<dl><div><dt>Team size</dt><dd>Solo</dd></div><div><dt>Genre</dt><dd>Platformer / Die &amp; Retry</dd></div><div><dt>Time</dt><dd>1 month</dd></div><div><dt>Context</dt><dd>Student project alongside the courses.</dd></div><div><dt>Role</dt><dd>Game Design / Programming / Level Design / Art</dd></div></dl></div></div></div></div><div class="pg "><div class="in"><div class="two w r"><div><h3>Slimey - Deaths</h3><figure><img src="img/deaths.jpg" alt="Slimey bursting into green blobs in a lab level" style="aspect-ratio:16/9;object-position:center"></figure></div><div><h3>Slimey - More</h3>
+<p>This mini-game was an individual assignment. The prompt was to make a One Button Game in 1 month, in parallel to the rest of the program. The game needed to be a fleshed out experience, including everything that makes a game complete: sounds, game feel, visuals, UI, working core gameplay, levels, etc.</p></div></div></div></div><div class="pg "><div class="in"><h3>Mechanics</h3><div class="two"><p>The slime moves forward on his own, changing direction when he touches a wall.</p><p>All the player can do is jump, using the space bar, and stick to walls. The twist is that when you stick to a wall, you have a 1-second window to make a decision:</p></div>
+<ol class="jump"><li><i>0 s</i>Jump before the 0.5-second mark and you jump in a straight line: a medium jump.</li><li><i>0.5 s</i>Jump after the 0.5-second mark and you do a high jump.</li><li><i>1 s</i>Don't jump at all and you drop from the wall, diagonally downward.</li></ol>
+<p>The mechanic works well because you need to stay calm while feeling the tension of an urgent decision, in a game that barely waits for you.</p></div></div><div class="pg "><div class="in"><div class="two"><div>
+<p>Everything was made by me except for the sounds and music that were found on a royalty-free website.</p><p>I enjoy doing pixel art for my 2D projects. I keep improving at it, and it helps me be flexible with my needs for icons, effects, etc.</p>
+<p>I'm proud of this project because the reviews from my teacher, classmates and friends were positive: the game was fun and the frustration was balanced well enough to keep them trying to succeed or beat their score instead of rage quitting, especially given the short time allowed for this project.</p></div>
+<div><h3>Slimey - Afterthoughts</h3><ul class=""><li>The feel of the animations needs rework: some timings are weird and unsatisfying, though I'm proud of using animation to display the 0.5-second jump mark. It's mostly what makes the game work, by being intradiegetic and intuitive.</li><li>More effects, camera shakes, particles and sounds to improve the quality of the experience.</li><li>Make the background more visually detached from the foreground, as it makes some parts confusing.</li><li>Implement a tutorial to introduce the mechanics.</li><li>Improve UI clarity, especially the buttons in the menu and in game.</li></ul></div></div></div></div></section><section id="the-light-above" class="tl"><div class="pg full"><div class="in"><img class="bg" src="img/watch.jpg" alt="A wrist monitor watch glowing in the dark"><div class="over"><h2>The light Above</h2>
+<p class="big">Freedom is lacking, and so is air. Using your oxygen tank and monitor watch, climb out of the hole that holds you prisoner in the terrifying remains of an underground society.</p>
+<dl><div><dt>Team Size</dt><dd>9 people</dd></div><div><dt>Genre</dt><dd>Horror game / FPS</dd></div><div><dt>Time</dt><dd>2 months</dd></div><div><dt>Context</dt><dd>Student project alongside the courses. Discovery of Unreal Engine 5.</dd></div><div><dt>Role</dt><dd>Game Design / Programming / Level Design / UI / UX</dd></div></dl><img class="eng" src="img/unreal.png" alt="Unreal Engine"></div></div></div><div class="pg "><div class="in"><div class="two"><div><h3>The light Above - Gameplay</h3><figure><a href="https://www.youtube.com/watch?v=crl6Xgp7kR4" target="_blank" rel="noopener"><img src="img/tla-gameplay.jpg" alt="The Light Above gameplay video, rails in a dark mine" style="aspect-ratio:16/9;object-position:center"></a><figcaption>Watch on YouTube</figcaption></figure>
+<p>This game is the first group project made during our discovery of Unreal Engine 5 at LISAA.</p></div><div>
+<p>The main mechanic is an oxygen system. Time and player actions make the oxygen level go down; the feedback is narrowing vision and faster breathing.<br>The player needs to find oxygen bottles to progress through the level and try to escape this hellhole and the creature they have awakened.</p>
+<p>The player can also mantle onto high surfaces, and check their oxygen tank stock and current tank level with their watch.</p>
+<p>My role on this project was mostly gameplay programming, story, world building, UI, Level Design and documentation.</p>
+<p>I’m proud of this project because, despite our limited early experience with UE5, we delivered an escalating dread experience that had the audience, including the jury, jumping out of their seats !</p></div></div></div></div><div class="pg "><div class="in"><h3>TLA - Afterthoughts</h3><div class="two gridp">
+<div><h4>Audio</h4><p>Several sections require a sound design rework; the music choice for the chase/running sequence did not support the intended pacing or tone.</p></div>
+<div><h4>Player Feel</h4><p>Character movement feels sluggish; the locomotion and responsiveness need tuning to improve feeling and flow.</p></div>
+<div><h4>Level Design</h4><p>The running phase is a highlight: despite limited visual cues and assets, the layout successfully funneled players along the intended path. We effectively guided navigation while sustaining tension with monster spawn locations and pressure.</p></div>
+<div><h4>Systems &amp; UX</h4><p>The oxygen-tank mechanic and the intradiegetic watch UI were strong contributions to genre tension and immersion.</p></div></div></div></div></section><section id="evil-tide" class="ev"><div class="pg "><div class="in"><div class="two w"><figure><img src="img/evil.jpg" alt="Evil Tide, first person view with a hammer and a rune" style="aspect-ratio:720/446;object-position:center"></figure><div><img class="eng" src="img/unreal.png" alt="Unreal Engine"><h2>Evil Tide</h2>
+<p>A portal has opened and demons are flooding into the world. The guardians have chosen you as humanity's defender. Using ancient runes and your blacksmith hammer, send your enemies flying into each other and combine elements to create powerful combos.</p>
+<dl><div><dt>Team Size</dt><dd>Solo</dd></div><div><dt>Genre</dt><dd>FPS / Wave-based arena</dd></div><div><dt>Time</dt><dd>2 months</dd></div><div><dt>Context</dt><dd>Student project alongside the courses.</dd></div></dl></div></div></div></div><div class="pg "><div class="in"><h3>Main Mechanics - knock back</h3><div class="two w"><figure><img src="img/knockback.jpg" alt="A demon charging the player" style="aspect-ratio:16/9;object-position:center"></figure>
+<ul class=""><li>Hammer blows <b>knock enemies back</b> (except stone type enemies, as they are too massive).</li><li><b>Knocked-back enemies that hit other enemies knock them back into the air as well</b> (except stone enemies), <b>interrupting them</b> and <b>inflicting damage</b>.</li><li>Enemies can be knocked back onto <b>spiked walls</b>. This kills them instantly and makes <b>extraction possible</b> for 3 seconds.</li></ul></div></div></div><div class="pg "><div class="in"><h3>Extraction / Infusion</h3><div class="two w r"><ul class=""><li>Weakened enemies = Low HP</li><li><b>Element can be extracted by attracting weakened enemies</b>. The rune is now infused with the extracted element.</li><li>This rune is used to <b>infuse your hammer</b>. With it, you can then <b>cast an elemental spell</b>. Only one spell can be cast per infusion.</li><li>The spells are: Ice Storm, Fireball, Wall of Earth Spikes. Each spell is designed to have both <b>defensive</b> and <b>offensive</b> uses.</li></ul><figure><img src="img/extraction.jpg" alt="A weakened enemy glowing yellow, ready for extraction" style="aspect-ratio:16/9;object-position:center"></figure></div></div></div><div class="pg wide"><div class="in"><h3>Use of spike walls</h3><figure><img src="img/spikes.jpg" alt="Demons in front of a wall of spikes" style="aspect-ratio:16/9;object-position:center"></figure></div></div><div class="pg "><div class="in"><div class="spells">
+<div class="ice"><h3>Ice Storm</h3><p>Ice tornado advancing straight ahead for 6 seconds.</p><p>Freezes all enemies it touches for 6 seconds.</p><p>Gives the player a respite and the opportunity to one-shot them.</p></div>
+<div class="fire"><h3>FireBall</h3><p>Launches a fireball affected by gravity. (Bullet drop)</p><p>Inflicts heavy damage on the first target hit. (45)<br>Upon impact, generates an AOE that inflicts moderate damage (15) and a pulse.</p><p>The pulse can be used by the player for rocket jumping if they jump and throw the fireball at their feet simultaneously.</p><p>Allows stone enemies to be knocked back (e.g. onto spikes for a one-shot).</p></div>
+<div class="stone"><h3>Stone Wall</h3><p>Builds a vertical wall of spikes in the ground.</p><p>Hold down to see a real-time preview of where the wall will be placed when the player releases the button.</p><p>Blocks enemies, forcing them to go around.</p><p>The spikes will always face the player when placed so that they can instantly send enemies towards them.</p></div></div>
+<p class="links"><a class="btn" href="https://drive.google.com/file/d/1mDbHm07HsgyqlpF6g3FLt1oW2YA8-uTi/view?usp=sharing" target="_blank" rel="noopener">GDD link</a></p></div></div></section></main><footer id="contact"><div class="pg "><div class="in"><a class="mail" href="mailto:charles.marchand.pro@gmail.com">charles.marchand.pro@gmail.com</a>
+<p class="links"><a class="btn" href="https://www.linkedin.com/in/charles-marchand-a53b82150/" target="_blank" rel="noopener">My Linkedin</a><a class="btn" href="https://github.com/Charles7598" target="_blank" rel="noopener">My Github</a><a class="btn" href="Charles-Marchand-Portfolio.pdf" download>Download as PDF</a><a class="btn" href="#top">Get back to summary</a></p></div></div></footer>
+</body></html>
