@@ -65,7 +65,7 @@ h1,h2,h3{font-family:"Sofia Sans Extra Condensed",Impact,sans-serif;font-weight:
 h1{font-size:clamp(64px,13.4vw,190px);line-height:.8;margin:0}h2{font-size:clamp(52px,7vw,92px)}h3{font-size:clamp(34px,4vw,52px)}
 h4{font-size:19px;margin:1.1em 0 .3em;color:var(--hot)}
 .sl h2,.sl h3{font-family:"Pixelify Sans",monospace;font-weight:600;text-transform:none;line-height:1}.sl h3{font-size:clamp(28px,3.3vw,42px)}.sl h2{font-size:clamp(56px,8vw,104px)}
-p{margin:0 0 1em;max-width:68ch}.big{font-size:clamp(19px,1.9vw,24px);line-height:1.42}b{color:var(--hot);font-weight:700}
+p{margin:0 0 1em;max-width:68ch}.who{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.9fr);gap:clamp(24px,4vw,56px)}.who h2{font-size:clamp(56px,8.4vw,120px)}.big{font-size:clamp(19px,1.9vw,24px);line-height:1.42}b{color:var(--hot);font-weight:700}
 ul{margin:0;padding:0;list-style:none}li{margin:0 0 .75em;padding-left:1.1em;position:relative}li:before{content:"";position:absolute;left:0;top:.55em;width:.45em;height:.45em;background:var(--hot)}
 figure{margin:0}img{display:block;max-width:100%}figure img{width:100%;object-fit:cover}figcaption{font-size:15px;margin-top:8px}figure a{display:block}figure+p{margin-top:18px}
 a{color:inherit}a:focus-visible{outline:3px solid currentColor;outline-offset:3px}
@@ -92,7 +92,7 @@ dl{margin:22px 0 0}dl div{display:grid;grid-template-columns:6.5em minmax(0,1fr)
 .top{position:sticky;top:0;z-index:5;background:#160507;color:#fff}.top nav{display:flex;gap:4px;overflow-x:auto;padding:0 max(5vw,12px);scrollbar-width:none}.top a{flex:none;padding:12px 10px;min-height:44px;font-weight:600;font-size:15px;text-decoration:none}.top a:hover{color:#ff8a84}
 .life{height:5px;background:#4a1015}.life i{display:block;height:100%;background:#ff3b41;transform-origin:0 0}
 @supports(animation-timeline:scroll()){.life i{animation:drain linear both;animation-timeline:scroll()}}@keyframes drain{to{transform:scaleX(0)}}
-@media(max-width:820px){.two,.w,.w.r,.sl .w.r{grid-template-columns:minmax(0,1fr)}.three{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.role{grid-column:1/-1;padding:0;margin-top:16px}.feel{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}.feel figure{grid-column:1/-1;grid-row:1}.spells,.jump{grid-template-columns:minmax(0,1fr)}.full{padding-top:56vw}.bg{width:100%;height:70vw;object-position:0 50%;-webkit-mask:linear-gradient(#000 60%,#0000);mask:linear-gradient(#000 60%,#0000)}}
+@media(max-width:820px){.who,.two,.w,.w.r,.sl .w.r{grid-template-columns:minmax(0,1fr)}.three{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.role{grid-column:1/-1;padding:0;margin-top:16px}.feel{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}.feel figure{grid-column:1/-1;grid-row:1}.spells,.jump{grid-template-columns:minmax(0,1fr)}.full{padding-top:56vw}.bg{width:100%;height:70vw;object-position:0 50%;-webkit-mask:linear-gradient(#000 60%,#0000);mask:linear-gradient(#000 60%,#0000)}}
 @media(max-width:600px){.worlds{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.worlds a{clip-path:none;margin:0;height:200px}.worlds span{padding:40px 12px 10px}h1{font-size:25vw}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.worlds img{transition:none}}
 </style></head><body id="top">
@@ -103,12 +103,12 @@ dl{margin:22px 0 0}dl div{display:grid;grid-template-columns:6.5em minmax(0,1fr)
 <a href="#slimey"><img src="img/deaths.jpg" alt=""><span>Slimey</span></a>
 <a href="#the-light-above"><img src="img/watch.jpg" alt="" style="object-position:42% 60%"><span>The light Above</span></a>
 <a href="#evil-tide"><img src="img/spikes.jpg" alt="" style="object-position:34% 50%"><span>Evil Tide</span></a>
-</nav></div></div><section id="who-am-i" class="paper"><div class="pg "><div class="in"><div class="two w"><div><h2>Who am I?</h2>
-<p>My name is Charles Marchand. I have been immersed in gaming and pop culture since I was very young, and I am very happy and excited to have made it my career.</p>
+</nav></div></div><section id="who-am-i" class="paper"><div class="pg "><div class="in"><div class="who"><h2>Who am I?</h2><div>
+<p class="big">My name is Charles Marchand. I have been immersed in gaming and pop culture since I was very young, and I am very happy and excited to have made it my career.</p>
 <p>I love prototyping combat systems and game systems, working on lore and narration, designing how to make everything come together in level design and, what I enjoy the most, working on the game feel: the art of making actions and the transitions between them satisfying. This is what keeps me playing a game for hundreds of hours, over and over.</p>
 <p>I'm always eager to learn new skills to achieve my goals. I love working with game engines and I'm not afraid of documentation.</p>
 <p>Originally in classic business studies, I shifted toward my passions after Covid. My first step was a full-stack development bootcamp at Le Wagon Paris.</p>
-</div><div><figure><img src="img/charles.jpg" alt="Portrait of Charles Marchand" style="aspect-ratio:1/1;object-position:50% 50%"></figure><p class="links"><a class="btn" href="https://drive.google.com/file/d/1fDZJzRa364iTk_2vaEc4GL1VZgE0vpOW/view?usp=sharing" target="_blank" rel="noopener">Link to my CV</a><a class="btn" href="Charles-Marchand-Portfolio.pdf" download>Download as PDF</a></p></div></div></div></div></section><section id="references" class="paper"><div class="pg covers"><div class="in"><h2>References</h2><div class="two"><div>
+<p class="links"><a class="btn" href="https://drive.google.com/file/d/1fDZJzRa364iTk_2vaEc4GL1VZgE0vpOW/view?usp=sharing" target="_blank" rel="noopener">Link to my CV</a><a class="btn" href="Charles-Marchand-Portfolio.pdf" download>Download as PDF</a></p></div></div></div></div></section><section id="references" class="paper"><div class="pg covers"><div class="in"><h2>References</h2><div class="two"><div>
 <p>These are games I spent countless hours on, or that were a one-time blast.<br>When a game appears on the list, the whole series is included.<br>A lot more games could be listed here, of course.</p></div><div>
 <p>You can find me nerding out about amazing universes like LOTR, Warhammer 40K, Warcraft, etc.<br>I'm also very fond of other media such as movies, anime and manga.</p></div></div>
 <figure><img src="img/games.jpg" alt="Covers of favourite games, among them World of Warcraft, Path of Exile 2, Destiny 2, Diablo, Dark Souls, Apex Legends, Overwatch, Tekken, Starcraft, Hades and Outer Wilds" style="aspect-ratio:800/407;object-position:center"></figure></div></div></section><section id="bloodbound" class="bb"><div class="pg "><div class="in"><div class="two w"><div><h2 class="logo"><img src="img/bloodbound.png" alt="BloodBound"></h2>
